@@ -1,8 +1,8 @@
 ---
-title: Getting Started — Photo Uploader v5
+title: Getting Started with Photo Uploader
 excerpt: >-
-  SQL-based photo upload workflow with Supabase, hybrid deduplication, email
-  alerts, and local backups.
+  SQL-based photo upload workflow powered by Supabase, with hybrid
+  deduplication, email alerts, and local backups.
 hidden: false
 ---
 Photo Uploader (v5) uploads photos to Google Photos while deduplicating files against a **Supabase (PostgreSQL)** database, sending **email alerts** when storage runs low, and maintaining **local SQLite backups** for disaster recovery.
